@@ -1,9 +1,13 @@
-## About
+# Hair Salon Website
 
-Slotify is an appointment booking and management system.
+A hobby project to build a modern website for a fictional hair salon. The website aims to create a welcoming online presence where customers can explore salon services, learn about the studio, and book appointments.
 
-The project aims to help businesses manage services, staff availability, and customer appointments.
+## Tech Stack
 
-## Project status
+- Frontend: React, TypeScript
+- Backend: PHP, Symfony
+- Database: PostgreSQL
 
-Currently in development.
+## Project Status
+
+Currently in development. The salon landing page is being built. Appointment booking functionality and backend integration are planned for upcoming development.
